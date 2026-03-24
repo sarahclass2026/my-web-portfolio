@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sarah Noorizada | Portfolio</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-md navbar-dark bg-primary py-3 sticky-top">
+    <div class="container">
+      <a class="navbar-brand mx-auto" href="#">Sarah Noorizada</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="d-flex ms-3">
+        <a href="https://github.com/sarahclass2026" class="text-white me-3" target="_blank"><i class="bi bi-github fs-4"></i></a>
+        <a href="https://x.com/Sarah_Noorizada" class="text-white me-3" target="_blank"><i class="bi bi-twitter fs-4"></i></a>
+      </div>
+    </div>
+  </nav>
+
+  <section id="home" class="vh-100 d-flex flex-column align-items-center justify-content-center bg-light text-center">
+    <h1 class="display-4">Hi! I'm Sarah Noorizada</h1>
+    <p class="lead mt-3">Frontend Developer & UI/UX Enthusiast</p>
+  </section>
+
+  <!-- بخش About بدون bg-secondary -->
+  <section id="about" class="vh-100 d-flex flex-column align-items-center justify-content-center bg-transparent text-dark text-center px-3">
+    <h2 class="mb-3">About Me</h2>
+    <p>I am a passionate frontend developer with a love for crafting visually appealing and user-friendly web applications. My goal is to create websites that not only perform flawlessly but also provide an engaging experience for users. I enjoy learning new technologies and continuously improving my skills to deliver the best results.</p>
+  </section>
+
+  <section id="projects" class="vh-100 d-flex flex-column align-items-center justify-content-center bg-light text-center px-3">
+    <h2 class="mb-4">Find Me Online</h2>
+    <p class="mb-4">You can check out my work and connect with me here:</p>
+
+    <div class="d-flex gap-4">
+      <a href="https://github.com/sarahclass2026" target="_blank" class="btn btn-dark px-4">
+        <i class="bi bi-github me-2"></i> GitHub
+      </a>
+      <a href="https://x.com/Sarah_Noorizada" target="_blank" class="btn btn-primary px-4">
+        <i class="bi bi-twitter-x me-2"></i> X Profile
+      </a>
+    </div>
+  </section>
+
+  <!-- بخش Contact بدون bg-secondary -->
+  <section id="contact" class="vh-100 d-flex flex-column align-items-center justify-content-center bg-transparent text-dark text-center px-3">
+    <h2 class="mb-4">Contact Me</h2>
+    <form class="w-75 w-md-50" id="contactForm">
+      <div class="mb-3">
+        <input type="text" class="form-control" placeholder="Your Name" required>
+      </div>
+      <div class="mb-3">
+        <input type="email" class="form-control" placeholder="Your Email" required>
+      </div>
+      <div class="mb-3">
+        <textarea class="form-control" rows="4" placeholder="Your Message" required></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary w-100">Send Message</button>
+    </form>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
